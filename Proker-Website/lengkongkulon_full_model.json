@@ -1,0 +1,310 @@
+{
+  "$schema_version": "1.0.0",
+  "mode": "unified-single-model",
+  "meta": {
+    "source": "https://lengkongkulon.desa.id/",
+    "platform": "easydes.id",
+    "scrapedAt": "2026-12-22",
+    "scope": "public_non_pii_only",
+    "notes": "Seluruh data publik dari situs eksisting Desa Lengkong Kulon disatukan dalam satu model siap konsumsi backend (Prisma/SQLite) dan frontend (Next.js)."
+  },
+  "identitas": {
+    "status": "populated",
+    "nama": "Desa Lengkong Kulon",
+    "kecamatan": "Sindangwangi",
+    "kabupaten": "Majalengka",
+    "provinsi": "Jawa Barat",
+    "kodePos": "45474",
+    "logoUrl": "https://majalengka.easydes.id/assets/upload-foto/logo_lengkong+kulon_warna.png",
+    "tagline": "Website Informasi Desa Lengkong Kulon",
+    "alamat": "Jalan Desa Lengkong Kulon No 01, Kec. Sindangwangi, Kab. Majalengka, Jawa Barat 45474",
+    "kontak": {
+      "email": "pemdeslengkongkulon@gmail.com",
+      "phone": "082117088141",
+      "instagram": "https://www.instagram.com/lengkongkulon2025",
+      "facebookPageName": "Lengkong Kulon Mandiri"
+    },
+    "dusunTeridentifikasi": [
+      "Dusun Lingga Jaya",
+      "Dusun Lampit Biru",
+      "Dusun Blok Dua"
+    ],
+    "easydesAndroidAppUrl": "https://play.google.com/store/apps/details?id=id.co.easystem.easydes"
+  },
+  "profil": {
+    "status": "empty_on_live_site",
+    "sejarah": {
+      "liveSiteStatus": "empty",
+      "waybackArchive2014": "Sasakala Desa Lengkong (legenda Sangkuriang–Dayang Sumbi–'Asup ka liang aya bangkong', Gunung Galumpit, Gunung Cabe; tokoh awal Buyut Samat, Buyut Lana, Buyut Sanjaya; daftar 14 Kuwu hingga 2014)."
+    },
+    "visiMisi": { "liveSiteStatus": "empty", "data": null },
+    "kondisiGeografis": { "liveSiteStatus": "empty", "data": null },
+    "strukturOrganisasi": { "liveSiteStatus": "empty", "data": null }
+  },
+  "pemerintahan": {
+    "status": "partial",
+    "perangkatDesa": [
+      { "no": 1, "nama": "Jawahir", "jabatan": "Kepala Desa", "dusun": "Dusun Lingga Jaya" },
+      { "no": 2, "nama": "Mohamad Toha", "jabatan": "Sekretaris Desa", "dusun": "Dusun Lampit Biru" },
+      { "no": 3, "nama": "Agus Subandi", "jabatan": "Kaur Keuangan", "dusun": "Dusun Lampit Biru" },
+      { "no": 4, "nama": "Iyas Raskam, S.Pd.I", "jabatan": "Kasi Kesejahteraan", "dusun": "Dusun Lingga Jaya" },
+      { "no": 5, "nama": "Agus Supriadi", "jabatan": "Kasi Pemerintahan", "dusun": "Dusun Blok Dua" },
+      { "no": 6, "nama": "Adi Supandi", "jabatan": "Kaur TU dan Umum", "dusun": "Dusun Lampit Biru" },
+      { "no": 7, "nama": "Muhamad Aripin", "jabatan": "Kasi Pelayanan", "dusun": "Dusun Blok Dua" },
+      { "no": 8, "nama": "Yeni Maryati", "jabatan": "Kaur Perencanaan", "dusun": "Dusun Lampit Biru" },
+      { "no": 9, "nama": "Budi Apriyagung", "jabatan": "Kadus Lampit Biru", "dusun": "Dusun Lampit Biru" },
+      { "no": 10, "nama": "Indra Nurceha", "jabatan": "Kadus Lingga Jaya", "dusun": "Dusun Blok Dua" }
+    ],
+    "lembaga": {
+      "pkk": [{ "nama": "Yayah Jasiah", "jabatan": "Ketua" }],
+      "rw": [{ "nama": "Emod", "jabatan": "Ketua RW 001" }],
+      "bpd": [],
+      "lpm": [],
+      "rt": [],
+      "lainnya": []
+    }
+  },
+  "statistik": {
+    "status": "partial_stale_2021",
+    "sumber": "EASYDES Desa Lengkong Kulon",
+    "tanggalRekam": "2021-01-22",
+    "ringkasan": {
+      "totalPenduduk": 3156,
+      "lakiLaki": 1584,
+      "perempuan": 1572,
+      "jumlahKK": null
+    },
+    "tingkatPendidikan": [
+      { "kategori": "Tamat SD/Sederajat", "total": 1222, "lakiLaki": 592, "perempuan": 630 },
+      { "kategori": "SLTP/Sederajat", "total": 683, "lakiLaki": 356, "perempuan": 327 },
+      { "kategori": "Tidak/Belum Sekolah", "total": 602, "lakiLaki": 305, "perempuan": 297 },
+      { "kategori": "SLTA/Sederajat", "total": 340, "lakiLaki": 181, "perempuan": 159 },
+      { "kategori": "Tidak Tamat SD/Sederajat", "total": 213, "lakiLaki": 104, "perempuan": 109 },
+      { "kategori": "Diploma IV/Strata I", "total": 48, "lakiLaki": 23, "perempuan": 25 },
+      { "kategori": "Tidak Diketahui", "total": 26, "lakiLaki": 12, "perempuan": 14 },
+      { "kategori": "Diploma I/II", "total": 17, "lakiLaki": 7, "perempuan": 10 },
+      { "kategori": "Strata II", "total": 5, "lakiLaki": 4, "perempuan": 1 }
+    ],
+    "halamanKosongAtauError": [
+      "Jenis Kelamin (/statistik/1)",
+      "Agama (/statistik/2)",
+      "Usia (/statistik/4)",
+      "Pekerjaan (/statistik/6)",
+      "SHDK (/statistik/7)",
+      "Kelompok Usia (/statistik/11)",
+      "Jenis Kelamin KK (/statistik/13)"
+    ]
+  },
+  "transparansi": {
+    "status": "empty",
+    "apbdes": { "tahun": 2026, "pendapatan": 0, "belanja": 0, "pembiayaan": 0 },
+    "statusIdm": { "2023": null, "2024": null, "2025": null },
+    "skorSdgs": null
+  },
+  "layanan": {
+    "status": "populated_guidelines_only",
+    "rekap": { "offlinePersen": 0, "onlinePersen": 0, "items": [] },
+    "layananManual": [
+      {
+        "nama": "Kartu Identitas Anak (KIA)",
+        "syarat": ["Kartu Keluarga", "Copy Akta Lahir", "Surat Nikah", "KTP-el Orangtua", "Pas foto anak 4x6 (di bawah 5 tahun tidak pakai pas foto)"]
+      },
+      {
+        "nama": "Akta Kematian",
+        "syarat": ["KK asli", "Copy KK", "Copy KTP Pelapor", "Copy KTP 2 Saksi", "Surat Keterangan Meninggal dari Dokter/Desa", "Formulir Permohonan"],
+        "tataCara": "Pelapor datang ke Dinas bersama saksi; setelah akta terbit dilanjutkan perubahan KK dengan KK asli."
+      },
+      {
+        "nama": "Akta Kelahiran WNI",
+        "syarat": ["Copy Akta Perkawinan orang tua", "Copy Surat Keterangan Kelahiran RS/Bidan", "Copy KK & KTP orang tua", "Copy KTP 2 Saksi", "Formulir isian"],
+        "tataCara": "Anak tercantum dalam KK orang tua; pelapor dan saksi menandatangani register di Dinas."
+      },
+      {
+        "nama": "Pencatatan Perkawinan WNI",
+        "syarat": ["Copy Akta Lahir mempelai", "Copy KK & KTP mempelai", "Surat Keterangan Belum Pernah Menikah dari Desa", "Surat Keterangan Perkawinan dari Desa", "Copy KTP 2 Saksi", "Pas foto berpasangan 4x6 (4 lembar)", "Formulir isian"]
+      },
+      {
+        "nama": "Akta Perceraian",
+        "syarat": ["Putusan Pengadilan Negeri berkekuatan hukum tetap untuk didaftarkan ke Catatan Sipil"]
+      },
+      {
+        "nama": "Kartu Keluarga (Penambahan Anak / Perubahan / Kehilangan / Pisah KK)",
+        "syarat": ["KK asli", "Surat Keterangan Kelahiran / Copy Akta / Formulir Perubahan Biodata / Surat Kehilangan Kepolisian sesuai jenis layanan"]
+      },
+      {
+        "nama": "Perekaman, Penerbitan & Perubahan Elemen KTP-el",
+        "syarat": ["Data persyaratan belum diisi di situs lama"]
+      },
+      {
+        "nama": "Surat Keterangan Tempat Tinggal Orang Asing",
+        "syarat": ["Copy Izin Tinggal Sementara Imigrasi", "Copy Paspor", "Copy STLD Kepolisian", "Copy KTP & KK Penjamin", "Pas foto 2x3 (2 lembar)", "No. HP Penjamin"]
+      },
+      {
+        "nama": "Surat Keterangan Pindah Antar Kab/Kota & Antar Provinsi",
+        "syarat": ["KK asli", "Surat Pengantar dari Kecamatan asal"],
+        "tataCara": "1) Mohon formulir di Desa -> 2) Mohon surat pengantar di Kecamatan -> 3) Serahkan KK asli & pengantar ke Dinas."
+      },
+      {
+        "nama": "Penerbitan Kutipan Kedua (Hilang / Rusak)",
+        "syarat": ["Surat laporan kehilangan Kepolisian atau kutipan rusak", "Copy KK", "Copy KTP", "Materai", "Formulir isian"]
+      }
+    ],
+    "kategoriSuratOnlineEasydes": {
+      "suratIzin": [
+        "Surat Izin Suami (Keluarga)",
+        "Surat Pernyataan Izin Suami",
+        "Surat Izin Orang Tua",
+        "Surat Izin Tidak Masuk Kerja",
+        "Surat Izin Keramaian",
+        "Surat Pernyataan Tanggung Jawab Mutlak",
+        "Surat Izin Usaha Mikro Kecil",
+        "Surat Dispensasi",
+        "Surat Izin Tebang / Potong Pohon"
+      ],
+      "suratKeteranganPopuler": [
+        "Surat Keterangan Domisili",
+        "Surat Keterangan Usaha (SKU)",
+        "Surat Keterangan Tidak Mampu (SKTM)",
+        "Surat Keterangan Kelahiran (F-2.01)",
+        "Surat Keterangan Kematian (F-2.29)",
+        "Surat Keterangan Nikah (N1-N4)",
+        "Surat Keterangan Pindah Desa/Kecamatan/Kabupaten/Provinsi",
+        "Surat Keterangan Penghasilan",
+        "Surat Keterangan Ahli Waris",
+        "Surat Keterangan Riwayat Tanah & Bebas Sengketa",
+        "Surat Keterangan Umum / SKD"
+      ],
+      "lainnyaPopuler": [
+        "Surat Pengantar SKCK",
+        "Surat Permohonan KTP",
+        "Surat Permohonan KK / Perubahan KK",
+        "Surat Kuasa",
+        "Kutipan Buku C Desa",
+        "Surat Pernyataan Kehilangan"
+      ]
+    }
+  },
+  "umkmLapak": {
+    "status": "empty",
+    "items": []
+  },
+  "peta": {
+    "status": "broken_on_live_site",
+    "error": "Halaman /peta error JS (ReferenceError: parsed is not defined) sehingga jatuh ke koordinat 0,0; widget beranda menunjuk default Jakarta (-6.2, 106.816666).",
+    "markers": []
+  },
+  "berita": {
+    "status": "populated",
+    "pengumuman": [],
+    "agenda": [],
+    "artikel": [
+      {
+        "id": 3163,
+        "slug": "kepala-desa-lengkong-kulon-ucapkan-selamat-hari-jadi-kabupaten-majalengka-ke-186",
+        "judul": "Kepala Desa Lengkong Kulon Ucapkan Selamat Hari Jadi Kabupaten Majalengka ke-186",
+        "kategori": "BERITA DESA",
+        "tanggal": "2026-02-11",
+        "views": 270,
+        "imageUrl": "https://lengkongkulon.desa.id/assets/uploads/d44bd1f9e5e81c568657dc4c33a4da38.jpeg",
+        "sourceUrl": "https://lengkongkulon.desa.id/artikel/3163-kepala-desa-lengkong-kulon-ucapkan-selamat-hari-jadi-kabupaten-majalengka-ke-186",
+        "isi": "Lengkong Kulon, Sindangwangi – Dalam rangka memperingati Hari Jadi Kabupaten Majalengka yang ke-186, Pemerintah Desa Lengkong Kulon, Kecamatan Sindangwangi, Kabupaten Majalengka turut menyampaikan ucapan selamat dan apresiasi atas perjalanan panjang Kabupaten Majalengka dalam membangun daerah dan meningkatkan kesejahteraan masyarakat.\n\nKepala Desa Lengkong Kulon, Jawahir, menyampaikan ucapan selamat Hari Jadi Kabupaten Majalengka ke-186 dengan penuh rasa bangga dan harapan. Momentum hari jadi ini menjadi pengingat akan sejarah, perjuangan, serta semangat kebersamaan seluruh elemen masyarakat dalam memajukan Majalengka ke arah yang lebih baik.\n\n“Selamat Hari Jadi Kabupaten Majalengka yang ke-186. Semoga Kabupaten Majalengka semakin maju, sejahtera, dan berdaya saing, serta senantiasa diberkahi dalam setiap langkah pembangunannya,” ujar Jawahir.\n\nLebih lanjut, Kepala Desa Jawahir juga mengajak seluruh masyarakat Desa Lengkong Kulon untuk terus menjaga persatuan, meningkatkan partisipasi dalam pembangunan desa, serta mendukung program-program pemerintah daerah demi terwujudnya Majalengka yang unggul dan berkelanjutan."
+      },
+      {
+        "id": 3134,
+        "slug": "kepala-desa-lengkong-kulon-hadiri-survey-pendahuluan-pemeriksaan-dan-audit-inspektorat-kabupaten-majalengka",
+        "judul": "Kepala Desa Lengkong Kulon Hadiri Survey Pendahuluan Pemeriksaan dan Audit Inspektorat Kabupaten Majalengka",
+        "kategori": "KEGIATAN DESA",
+        "tanggal": "2026-01-22",
+        "views": 441,
+        "imageUrl": "https://lengkongkulon.desa.id/assets/uploads/2145f285389819d657ca60ccbc47b838.jpeg",
+        "sourceUrl": "https://lengkongkulon.desa.id/artikel/3134-kepala-desa-lengkong-kulon-hadiri-survey-pendahuluan-pemeriksaan-dan-audit-inspektorat-kabupaten-majalengka",
+        "isi": "Lengkong Kulon – Pemerintah Desa Lengkong Kulon menerima kegiatan survey pendahuluan dalam rangka pemeriksaan dan audit dari Inspektorat Kabupaten Majalengka. Kegiatan ini dilaksanakan pada hari Kamis, 22 Januari 2026, bertempat di Kantor Desa Lengkong Kulon.\n\nSurvey pendahuluan ini merupakan tahapan awal sebelum dilaksanakannya pemeriksaan dan audit secara menyeluruh terhadap penyelenggaraan pemerintahan desa, khususnya terkait administrasi, pengelolaan keuangan desa, serta pelaksanaan program dan kegiatan yang telah dilaksanakan.\n\n“Survey pendahuluan ini sangat penting sebagai langkah awal evaluasi. Kami siap bersikap terbuka dan kooperatif, serta berharap melalui kegiatan ini dapat meningkatkan akuntabilitas dan transparansi dalam pengelolaan pemerintahan desa,” ujar Jawahir."
+      },
+      {
+        "id": 3121,
+        "slug": "gerakan-bersih-bersih-rumah-ibadah-warnai-peringatan-hari-desa-nasional-2026-di-desa-lengkong-kulon",
+        "judul": "Gerakan Bersih-Bersih Rumah Ibadah Warnai Peringatan Hari Desa Nasional 2026 di Desa Lengkong Kulon",
+        "kategori": "KEGIATAN DESA",
+        "tanggal": "2026-01-11",
+        "views": 344,
+        "imageUrl": "https://lengkongkulon.desa.id/assets/uploads/c796f56bc6a0ef3c3e7ba76ea7650114.jpeg",
+        "sourceUrl": "https://lengkongkulon.desa.id/artikel/3121-gerakan-bersih-bersih-rumah-ibadah-warnai-peringatan-hari-desa-nasional-2026-di-desa-lengkong-kulon",
+        "isi": "Dalam rangka memperingati Hari Desa Nasional Tahun 2026, Pemerintah Desa Lengkong Kulon melaksanakan kegiatan gerakan bersih-bersih rumah ibadah pada Minggu, 11 Januari 2026 mulai pukul 07.00 WIB di Masjid Jami Miftahussalam, Desa Lengkong Kulon.\n\nKegiatan dipimpin langsung oleh Kepala Desa Jawahir dan diikuti Tim Kecamatan Sindangwangi, perangkat desa, masyarakat setempat, serta jamaah masjid untuk membersihkan halaman, tempat wudhu, hingga ruang utama ibadah."
+      },
+      {
+        "id": 3114,
+        "slug": "kepala-desa-lengkong-kulon-jawahir-laksanakan-himbauan-sesuai-surat-edaran-bupati-majalengka-pada-malam-tahun-baru",
+        "judul": "Kepala Desa Lengkong Kulon Jawahir Laksanakan Himbauan Sesuai Surat Edaran Bupati Majalengka pada Malam Tahun Baru",
+        "kategori": "BERITA DESA",
+        "tanggal": "2025-12-31",
+        "views": 600,
+        "imageUrl": "https://lengkongkulon.desa.id/assets/uploads/278c50a51d36ac05cbb0cd601078f3a1.jpg",
+        "sourceUrl": "https://lengkongkulon.desa.id/artikel/3114-kepala-desa-lengkong-kulon-jawahir-laksanakan-himbauan-sesuai-surat-edaran-bupati-majalengka-pada-malam-tahun-baru",
+        "isi": "Lengkong Kulon – Kepala Desa Lengkong Kulon, Jawahir, melaksanakan himbauan kepada seluruh masyarakat desa sesuai Surat Edaran Bupati Majalengka Nomor: 100.3.4/39/2025 guna menjaga kondusivitas pada perayaan Malam Tahun Baru 2026 dengan cara sederhana, tertib, dan menghindari petasan berlebihan maupun konvoi."
+      },
+      {
+        "id": 3113,
+        "slug": "kepala-desa-lengkong-kulon-tinjau-lokasi-pembangunan-gedung-koperasi-merah-putih-lengkong-kulon",
+        "judul": "Kepala Desa Lengkong Kulon Tinjau Lokasi Pembangunan Gedung Koperasi Merah Putih Lengkong Kulon",
+        "kategori": "KEGIATAN DESA",
+        "tanggal": "2025-12-31",
+        "views": 370,
+        "imageUrl": "https://lengkongkulon.desa.id/assets/uploads/f4ecd4055760bcff6bf7c8e23dbf2572.jpg",
+        "sourceUrl": "https://lengkongkulon.desa.id/artikel/3113-kepala-desa-lengkong-kulon-tinjau-lokasi-pembangunan-gedung-koperasi-merah-putih-lengkong-kulon",
+        "isi": "Lengkong Kulon – Kepala Desa Lengkong Kulon, Jawahir, meninjau dan mengukur langsung lokasi rencana pembangunan Gedung Koperasi Merah Putih Desa Lengkong Kulon pada Selasa, 31 Desember 2025 sebagai pusat penguatan ekonomi kerakyatan desa."
+      },
+      {
+        "id": 3110,
+        "slug": "pemdes-lengkong-kulon-mengikuti-apel-pagi-bersama-dkp3-kab-majalengka-digelar-di-dinas-dkp3-kab-majalengka",
+        "judul": "Pemdes Lengkong Kulon Mengikuti Apel Pagi Bersama DKP3 Kab. Majalengka",
+        "kategori": "KEGIATAN DESA",
+        "tanggal": "2025-12-30",
+        "views": 407,
+        "imageUrl": "https://lengkongkulon.desa.id/assets/uploads/0aaf1b723af4ac346f9ece9acf7df7c5.jpeg",
+        "sourceUrl": "https://lengkongkulon.desa.id/artikel/3110-pemdes-lengkong-kulon-mengikuti-apel-pagi-bersama-dkp3-kab-majalengka-digelar-di-dinas-dkp3-kab-majalengka",
+        "isi": "Lengkong Kulon, Sindangwangi – Pemerintah Desa Lengkong Kulon melaksanakan apel pagi bersama Dinas Ketahanan Pangan, Pertanian, dan Perikanan (DKP3) Kabupaten Majalengka pada Selasa, 30 Desember 2025 untuk memperkuat sinergi sektor ketahanan pangan, pertanian, dan perikanan."
+      },
+      {
+        "id": 3111,
+        "slug": "desa-lengkong-kulon-raih-terbaik-i-pada-kegiatan-limpung-award-wp-terbanyak-kabupaten-majalengka-tahun-2025",
+        "judul": "Desa Lengkong Kulon Raih Terbaik I pada Kegiatan Limpung Award WP Terbanyak Kabupaten Majalengka Tahun 2025",
+        "kategori": "BERITA DESA",
+        "tanggal": "2025-12-24",
+        "views": 509,
+        "imageUrl": "https://lengkongkulon.desa.id/assets/uploads/2e8e4b67b5249673535d66608c3a0ef0.jpeg",
+        "sourceUrl": "https://lengkongkulon.desa.id/artikel/3111-desa-lengkong-kulon-raih-terbaik-i-pada-kegiatan-limpung-award-wp-terbanyak-kabupaten-majalengka-tahun-2025",
+        "isi": "Lengkong Kulon, Sindangwangi – Desa Lengkong Kulon berhasil meraih Predikat Desa Terbaik I pada kegiatan Limpung Award Wajib Pajak (WP) Terbanyak Kabupaten Majalengka Tahun 2025 pada 24 Desember 2025 atas kepatuhan dan partisipasi tinggi masyarakat dalam perpajakan."
+      },
+      {
+        "id": 3112,
+        "slug": "gerakan-bersih-bersih-setiap-hari-jumat-di-desa-lengkong-kulon",
+        "judul": "Gerakan Bersih-Bersih Setiap Hari Jumat di Desa Lengkong Kulon",
+        "kategori": "KEGIATAN DESA",
+        "tanggal": "2025-09-20",
+        "views": 319,
+        "imageUrl": "https://lengkongkulon.desa.id/assets/uploads/f9e3b9276177de7051be92e403b7ac60.jpeg",
+        "sourceUrl": "https://lengkongkulon.desa.id/artikel/3112-gerakan-bersih-bersih-setiap-hari-jumat-di-desa-lengkong-kulon",
+        "isi": "Lengkong Kulon, Sindangwangi – Pemerintah Desa dan warga Desa Lengkong Kulon rutin melaksanakan Gerakan Jumat Bersih (Jumsih) membersihkan jalan desa, saluran air, dan fasilitas umum sebagai dukungan program kebersihan lingkungan Kabupaten Majalengka."
+      }
+    ]
+  },
+  "album": {
+    "status": "partial_broken_pagination",
+    "catatan": "Pagination halaman 1-7 statis (selalu mengembalikan 6 foto yang sama tanpa judul/caption).",
+    "fotoUrls": [
+      "https://lengkongkulon.desa.id/assets/uploads/fa1dba1f0913aba1b665fd9bdabfc665.jpeg",
+      "https://lengkongkulon.desa.id/assets/uploads/c8e237448f6473cabbd75cbe43b40c1b.jpeg",
+      "https://lengkongkulon.desa.id/assets/uploads/737a1f457ee8e09040269056572291b6.jpeg",
+      "https://lengkongkulon.desa.id/assets/uploads/9f00491a41fb17dfd437a89d13f88f3d.jpeg",
+      "https://lengkongkulon.desa.id/assets/uploads/380973fd1a9c1acd12fcb1f1cd667bb8.jpeg",
+      "https://lengkongkulon.desa.id/assets/uploads/acef167524f1b9080768aed8425ce8ed.jpeg"
+    ]
+  },
+  "ekstensiProkerKkn": {
+    "catatan": "Slot kosong yang tidak ada di situs eksisting dan akan diisi oleh proyek KKN (Website 1 & Website 2).",
+    "petaSpasial": { "sarpras": [], "umkm": [], "arahLengkong": [], "stuntingAgregatPerDusun": [] },
+    "komoditasPerikanan": { "pasarIkan": [], "sensorKolam": [] },
+    "arsipBudaya": [],
+    "wisataStoryQuest": { "pos": [], "paketWisata": [], "ruteTransit": [], "guidebookPdfUrl": null }
+  }
+}
